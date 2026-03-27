@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+  <header class="bg-white shadow-md fixed w-full top-0 z-10">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-blue-600">MyPortfolio</h1>
+      <nav class="space-x-6">
+        <a href="#home" class="hover:text-blue-600">Home</a>
+        <a href="#about" class="hover:text-blue-600">About</a>
+        <a href="#skills" class="hover:text-blue-600">Skills</a>
+        <a href="#projects" class="hover:text-blue-600">Projects</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <section id="home" class="min-h-screen flex items-center justify-center bg-blue-50 pt-20">
+    <div class="container mx-auto flex flex-col md:flex-row items-center justify-center gap-10 px-6">
+      <div class="flex justify-center">
+        <img src="a.png" alt="Profile Image"
+          class="w-60 h-60 rounded-full object-cover shadow-lg border-4 border-blue-400">
+      </div>
+      <div class="text-center md:text-left">
+        <h2 class="text-4xl font-bold mb-4">Hi, I'm Thanmayee</h2>
+        <p class="text-xl text-gray-600">Full Stack Developer</p>
+        <p class="mt-4 max-w-md">
+          I build modern web applications using React, Node.js, and MongoDB.
+        </p>
+        <a href="#projects" class="mt-6 inline-block bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700">View Projects </a>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="py-16 container mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-6">About Me</h2>
+    <p class="text-center max-w-2xl mx-auto">
+      I am a passionate developer with experience in building full-stack applications.
+      I enjoy solving problems and creating user-friendly interfaces using modern technologies.
+    </p>
+  </section>
+  <section id="skills" class="bg-gray-200 py-16">
+    <h2 class="text-3xl font-bold text-center mb-8">Skills</h2>
+    <div class="flex flex-wrap justify-center gap-4">
+      <span class="bg-white px-4 py-2 rounded shadow">HTML</span>
+      <span class="bg-white px-4 py-2 rounded shadow">CSS</span>
+      <span class="bg-white px-4 py-2 rounded shadow">JavaScript</span>
+      <span class="bg-white px-4 py-2 rounded shadow">React</span>
+      <span class="bg-white px-4 py-2 rounded shadow">PHP</span>
+      <span class="bg-white px-4 py-2 rounded shadow">MySql</span>
+      <span class="bg-white px-4 py-2 rounded shadow">Node.js</span>
+      <span class="bg-white px-4 py-2 rounded shadow">MongoDB</span>
+    </div>
+  </section>
+  <section id="projects" class="py-16 container mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-8">Projects</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
+        <h3 class="text-xl font-semibold mb-2">IOT-Based Human Tracking System  </h3>
+        <p class="text-gray-600 mb-4">Designed an IOT-enabled GPS-based human tracking prototype without internet or Bluetooth.   </p>
+        <a href="#" class="text-blue-600 hover:underline">View Project</a>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
+        <h3 class="text-xl font-semibold mb-2">AgriMarket Hub – AI-Based Crop Quality and Price Prediction App </h3>
+        <p class="text-gray-600 mb-4">Developed a mobile app that classifies crop quality from images and predicts market prices using machine learning models.  </p>
+        <a href="#" class="text-blue-600 hover:underline">View Project</a>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
+        <h3 class="text-xl font-semibold mb-2">E-commerce Website</h3>
+        <p class="text-gray-600 mb-4"> Shopping platform with cart and product management system.</p>
+        <a href="#" class="text-blue-600 hover:underline">View Project</a>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="bg-blue-50 py-16">
+    <h2 class="text-3xl font-bold text-center mb-6">Contact</h2>
+    <div class="text-center space-y-2">
+      <p>Email: thanmayeeambekallu@gmail.com</p>
+      <p>Phone: +91 8105316535</p>
+      <div class="space-x-4 mt-4">
+        <a href="https://www.linkedin.com/in/thanmayee-ambekallu" class="text-blue-600 hover:underline">LinkedIn</a>
+        <a href="https://github.com/in/thanmayee222026/" class="text-blue-600 hover:underline">GitHub</a>
+      </div>
+    </div>
+  </section>
+<footer class="bg-black text-white py-6 mt-10 flex items-center justify-center border-t border-gray-700">
+<p>© 2026 Thanmayee. All rights reserved.</p>
+</footer>
+</body>
+</html>
